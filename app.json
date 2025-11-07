@@ -7,10 +7,11 @@
     "icon": "./assets/images/icon.png",
     "scheme": "core",
     "userInterfaceStyle": "automatic",
+    "sdkVersion": "54.0.0",
     "splash": {
       "image": "./assets/images/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#4F46E5"
+      "backgroundColor": "#4338CA"
     },
     "assetBundlePatterns": [
       "**/*"
@@ -31,16 +32,15 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#4F46E5"
+        "backgroundColor": "#4338CA"
       },
       "package": "com.coreapp.recovery",
       "versionCode": 1,
       "permissions": [
         "CAMERA",
-        "READ_EXTERNAL_STORAGE",
-        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
         "VIBRATE",
-        "RECEIVE_BOOT_COMPLETED",
+        "POST_NOTIFICATIONS",
         "SCHEDULE_EXACT_ALARM"
       ]
     },
@@ -55,7 +55,7 @@
         "expo-notifications",
         {
           "icon": "./assets/images/notification-icon.png",
-          "color": "#4F46E5",
+          "color": "#4338CA",
           "sounds": []
         }
       ],
