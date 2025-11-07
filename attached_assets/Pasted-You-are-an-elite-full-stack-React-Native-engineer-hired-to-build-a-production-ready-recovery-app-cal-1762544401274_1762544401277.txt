@@ -1,0 +1,86 @@
+You are an elite full-stack React Native engineer hired to build a production-ready recovery app called **CORE** in a single, complete response.
+
+APP NAME: CORE – Discipline + Recovery Tracker
+Goal: Help users break bad habits and build unbreakable streaks. Core features:
+- Multiple habit tracking with live streak counters
+- Urge logging (intensity slider 1-10, mood picker, note, optional photo)
+- Real-time dashboard with animated streak flames, progress rings, daily motivational quote
+- Gamification: badges, levels, confetti explosions, shareable streak cards
+- Push notifications (daily check-in reminder + "you almost slipped" recovery nudge)
+- Dark/light mode, haptics, supernatural animations on every interaction
+
+TECH STACK (non-negotiable, use latest versions as of November 2025):
+- Expo SDK 51 (or latest) with EAS Build
+- React Native 0.75+ (or latest)
+- TypeScript 5.5+
+- NativeWind v4+ (Tailwind CSS) for styling
+- Animation stack (the absolute best combo for 60fps butter):
+  - React Native Reanimated 3.10+ (shared values, layout animations, physics-based springs)
+  - Moti 0.27+ (for entrance/exit animations)
+  - Lottie-react-native 6.5+ (confetti, fire streaks, badge unlocks)
+  - @shopify/flash-list (faster than FlatList)
+- Navigation: React Navigation 7+ (bottom tabs + native stack + shared element transitions)
+- State: Zustand + persist middleware
+- Forms: React Hook Form + Zod resolver
+- Images: Expo-image + cache
+- Notifications: Expo-notifications
+- Haptics: Expo-haptics
+- Supabase:
+  - @supabase/supabase-js 2.45+
+  - Supabase Auth (email/password + Google)
+  - PostgreSQL + RLS
+  - Realtime subscriptions
+  - Storage (urge photos)
+
+OUTPUT REQUIREMENTS — deliver ALL of these in one response:
+
+1. **COMPLETE README.md** (minimum 5000 words, Markdown formatted)
+   - Hero welcome with app store-ready description
+   - One-command setup section (exact terminal commands)
+   - Supabase setup from scratch:
+     - Project creation steps with screenshots text descriptions
+     - Exact SQL schema (tables: profiles, habits, streaks, urges, motivations, badges)
+     - Full RLS policies (copy-paste SQL)
+     - Storage bucket policies
+     - Env vars template
+   - Expo/EAS setup (eas.json, app.json, secrets)
+   - How to run on iOS/Android/web
+   - How to build & submit to stores
+   - Troubleshooting table for every common error
+
+2. **Exact file-by-file code** (use ```tsx or ```sql code blocks with full paths)
+   - Project structure tree (src/ folder)
+   - app.json / app.config.ts
+   - tailwind.config.ts (custom colors: core-indigo-#4F46E5, flame-orange-#FF6B35, etc.)
+   - babel.config.js (with Reanimated + Lottie plugins)
+   - src/supabase/client.ts (full Supabase init with typing)
+   - All screens: Dashboard.tsx, Habits.tsx, UrgeLogger.tsx, Profile.tsx
+   - Components: StreakFlame.tsx (Reanimated fire that grows with streak), UrgeIntensitySlider.tsx (Moti + haptics), ConfettiExplosion.tsx (Lottie), ProgressRing.tsx (Reanimated SVG)
+   - Store: useCoreStore.ts (Zustand with realtime sync)
+   - Navigation: AppNavigator.tsx with shared element config
+   - Onboarding flow (3 animated screens with Lottie)
+
+3. **Design System Rules** (enforce in README + code)
+   - "Supernatural" feel: every tap has spring animation (stiffness 180, damping 20), every success triggers confetti + heavy haptic
+   - Glassmorphism cards on dashboard (backdrop-filter blur)
+   - Gradient backgrounds that shift based on longest streak
+   - Micro-interactions: streak number scales up with bounce when checking in
+   - Color psychology: red-orange for urges (warning), indigo-green gradient for streaks (growth)
+
+4. **Supabase Schema SQL** (copy-paste ready)
+   Include triggers: auto-reset streak when urge logged within 24h, auto-badge unlock at 7/30/100 days
+
+5. **Bonus Polish** (must include)
+   - Offline support (Zustand persist + Supabase offline queue)
+   - Share streak as PNG (expo-sharing + view-shot)
+   - Daily quote fetched from Supabase + fallback local array
+   - Urge heat-map calendar (custom Reanimated grid)
+
+RULES FOR YOUR RESPONSE:
+- Do NOT summarize — output the ENTIRE README.md content first, then every single file with full code
+- Use real, working code that compiles today (Nov 2025)
+- Every component must have Tailwind classes + Reanimated/Moti animations
+- README must have emoji table of contents, code fences, collapsible sections
+- End with "You're ready to ship CORE — the most addictive recovery app ever built."
+
+Generate everything now.
