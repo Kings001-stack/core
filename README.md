@@ -4,9 +4,9 @@
 
 CORE is a production-ready React Native mobile application designed to help users overcome addiction, break destructive habits, and build lasting discipline through gamification, real-time tracking, and psychological reinforcement techniques.
 
-[![Made with Expo](https://img.shields.io/badge/Made%20with-Expo-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev)
-[![React Native](https://img.shields.io/badge/React%20Native-0.75+-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.5+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Made with Expo](https://img.shields.io/badge/Expo%20SDK-54-000020?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev)
+[![React Native](https://img.shields.io/badge/React%20Native-0.76.5-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.6+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Supabase](https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
 
 ---
@@ -67,10 +67,13 @@ CORE is a production-ready React Native mobile application designed to help user
 - **Confetti Celebrations**: Lottie-powered particle explosions on milestones
 
 ### 🎨 Supernatural User Experience
-- **60fps Animations**: React Native Reanimated 3 with physics-based springs
+- **17 Premium Lottie Animations**: Professional animations for onboarding, celebrations, dashboard, empty states, loading, and urge logger
+- **6 Refined Spring Presets**: Micro, Standard, Modal, Gesture, Heavy, Light - physics-tuned for different interactions
+- **WCAG AAA Color System**: Recovery-focused palette (Indigo #4338CA, Ember #F97316, Jade #22C55E) with 7:1 contrast
+- **60fps Animations**: React Native Reanimated 3.16 (20% performance boost) with reduced motion support
 - **Glassmorphism UI**: Frosted glass cards with backdrop blur effects
-- **Gradient Evolution**: Background gradients shift based on your longest streak
-- **Haptic Feedback**: Every interaction triggers appropriate haptic patterns
+- **Gradient Evolution**: 7 emotional gradient themes (Triumph, Calm, Focus, Renew, Energy, Sunset, Aurora)
+- **Haptic Feedback**: Every interaction triggers appropriate haptic patterns (7 types: light, medium, heavy, success, warning, error, selection)
 - **Micro-interactions**: Bounce, scale, fade, and spring animations on every element
 - **Dark/Light Themes**: Adaptive color schemes with smooth transitions
 

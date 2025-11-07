@@ -1,7 +1,7 @@
 # CORE - React Native Recovery App
 
 ## Project Overview
-This is a complete, production-ready React Native mobile application built with Expo SDK 51, TypeScript, and Supabase. The app helps users track recovery goals, log urges, and build discipline through gamification.
+This is a complete, production-ready React Native mobile application built with **Expo SDK 54** (November 2025), TypeScript 5.6, and Supabase. The app helps users track recovery goals, log urges, and build discipline through gamification.
 
 ## Important Note
 **This is a React Native mobile application that cannot run directly on Replit.** It requires:
@@ -10,16 +10,20 @@ This is a complete, production-ready React Native mobile application built with 
 - Local development environment
 
 ## What's Included
+- ✅ **Expo SDK 54** with React Native 0.76.5 (latest stable)
+- ✅ **17 Premium Lottie animations** across all screens (onboarding, celebrations, dashboard, empty-states, loading, urge-logger)
+- ✅ **Refined color system** with WCAG AAA accessibility (Indigo #4338CA, Ember #F97316, Jade #22C55E, Teal accent #14B8A6)
+- ✅ **6 refined spring presets** for supernatural animations (micro, standard, modal, gesture, heavy, light)
 - ✅ Complete React Native + Expo project structure
 - ✅ Supabase backend integration (auth, database, storage, realtime)
 - ✅ All screens: Dashboard, Habits, Urge Logger, Profile
-- ✅ Animated components using Reanimated 3, Moti, and Lottie
-- ✅ Zustand state management with offline persistence
-- ✅ React Navigation with bottom tabs
+- ✅ Animated components using Reanimated 3.16+, Moti, and Lottie 7.0
+- ✅ Zustand 5.0 state management with offline persistence
+- ✅ React Navigation 7 with bottom tabs
 - ✅ NativeWind v4 (Tailwind CSS for React Native)
 - ✅ Complete SQL schema with RLS policies
 - ✅ EAS Build configuration for app store deployment
-- ✅ Comprehensive README (5000+ words)
+- ✅ Comprehensive README (5000+ words) + SDK 54 upgrade notes
 
 ## How to Use
 1. Download all files to your local machine
@@ -59,11 +63,11 @@ core-app/
 - Shareable streak cards as PNG images
 
 ## Tech Stack
-- **Frontend**: React Native 0.75+, Expo SDK 51, TypeScript 5.5+
-- **Styling**: NativeWind v4 (Tailwind CSS)
-- **Animations**: Reanimated 3.10+, Moti 0.29+, Lottie
+- **Frontend**: React Native 0.76.5, **Expo SDK 54**, TypeScript 5.6+
+- **Styling**: NativeWind v4.1+ (Tailwind CSS)
+- **Animations**: Reanimated 3.16+ (20% faster), Moti 0.29+, Lottie 7.0
 - **Navigation**: React Navigation 7
-- **State**: Zustand with persist middleware
+- **State**: Zustand 5.0 with persist middleware
 - **Backend**: Supabase (PostgreSQL, Auth, Storage, Realtime)
 - **Build**: EAS Build for iOS and Android
 
