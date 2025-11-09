@@ -83,11 +83,11 @@ export const getStreakEmoji = (streakDays: number): string => {
 export const getMotivationalMessage = (streakDays: number): string => {
   if (streakDays === 0) return 'Start your journey today!';
   if (streakDays === 1) return 'Great start! Keep going!';
-  if (streakDays < 7) return `${streakDays} days strong! You're building momentum!`;
-  if (streakDays === 7) return '🎉 One week! You're unstoppable!';
+  if (streakDays < 7) return `${streakDays} days strong! You"re building momentum!`;
+  if (streakDays === 7) return "🎉 One week! You're unstoppable!";
   if (streakDays < 30) return `${streakDays} days of discipline! Keep pushing!`;
-  if (streakDays === 30) return '🏆 One month! You're a warrior!';
+  if (streakDays === 30) return "🏆 One month! You're a warrior!";
   if (streakDays < 100) return `${streakDays} days! Elite level discipline!`;
-  if (streakDays === 100) return '💎 100 DAYS! You're a legend!';
+  if (streakDays === 100) return "💎 100 DAYS! You're a legend!";
   return `${streakDays} days! Absolutely incredible!`;
 };

@@ -2,6 +2,7 @@ import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Session } from '@supabase/supabase-js';
+import { Text } from 'react-native';
 
 import LoginScreen from '../screens/auth/LoginScreen';
 import SignUpScreen from '../screens/auth/SignUpScreen';
@@ -38,7 +39,7 @@ function MainTabs() {
         component={DashboardScreen}
         options={{
           tabBarLabel: 'Dashboard',
-          tabBarIcon: ({ color }) => <Text style={{ fontSize: 24 }}>🏠</Text>,
+          tabBarIcon: () => <Text style={{ fontSize: 24 }}>🏠</Text>,
         }}
       />
       <Tab.Screen
@@ -46,7 +47,7 @@ function MainTabs() {
         component={HabitsScreen}
         options={{
           tabBarLabel: 'Habits',
-          tabBarIcon: ({ color }) => <Text style={{ fontSize: 24 }}>🎯</Text>,
+          tabBarIcon: () => <Text style={{ fontSize: 24 }}>🎯</Text>,
         }}
       />
       <Tab.Screen
@@ -54,7 +55,7 @@ function MainTabs() {
         component={UrgeLoggerScreen}
         options={{
           tabBarLabel: 'Log Urge',
-          tabBarIcon: ({ color }) => <Text style={{ fontSize: 24 }}>📝</Text>,
+          tabBarIcon: () => <Text style={{ fontSize: 24 }}>📝</Text>,
         }}
       />
       <Tab.Screen
@@ -62,7 +63,7 @@ function MainTabs() {
         component={ProfileScreen}
         options={{
           tabBarLabel: 'Profile',
-          tabBarIcon: ({ color }) => <Text style={{ fontSize: 24 }}>👤</Text>,
+          tabBarIcon: () => <Text style={{ fontSize: 24 }}>👤</Text>,
         }}
       />
     </Tab.Navigator>

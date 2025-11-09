@@ -4,12 +4,9 @@
     "slug": "core-recovery-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
     "scheme": "core",
     "userInterfaceStyle": "automatic",
-    "sdkVersion": "54.0.0",
     "splash": {
-      "image": "./assets/images/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#4338CA"
     },
@@ -31,7 +28,6 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#4338CA"
       },
       "package": "com.coreapp.recovery",
@@ -46,15 +42,13 @@
     },
     "web": {
       "bundler": "metro",
-      "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "output": "static"
     },
     "plugins": [
       "expo-router",
       [
         "expo-notifications",
         {
-          "icon": "./assets/images/notification-icon.png",
           "color": "#4338CA",
           "sounds": []
         }
